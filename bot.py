@@ -21,7 +21,7 @@ except ImportError:
 # ============================================================
 #  কনফিগারেশন (Configuration)
 # ============================================================
-TOKEN = "8907855740:AAG6sN53HdYYps0CD_TJZhcRMJ0k9SJPoKM"
+TOKEN = "8907855740:AAEV5m8ZxcKhqVpm55ODOZQ2PEMg55nW7UY"
 ADMIN_ID = 6901639746
 
 # ── 2 Panel Configuration ──
